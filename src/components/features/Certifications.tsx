@@ -30,12 +30,14 @@ const CERT_CATEGORY: Record<string, string> = {
   cert_python:    "Backend",
   cert_aws:       "Cloud",
   cert_gitlab:    "DevOps",
+  cert_laravel_php: "Backend",
+  cert_wordpress: "CMS",
 };
 
 // Kolor kropki kategorii (dekoracja — cyan dozwolony jako kropka, nie tekst)
 const CAT_COLOR: Record<string, string> = {
   Frontend: "#e879f9", Backend: "#a855f7", Bazy: "#818cf8", DevOps: "#22d3ee",
-  AI: "#c084fc", "Języki": "#f0abfc", Cloud: "#60a5fa",
+  AI: "#c084fc", "Języki": "#f0abfc", Cloud: "#60a5fa", CMS: "#3b82f6",
 };
 
 type Certificate = (typeof data.certificates)[number];
