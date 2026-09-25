@@ -19,6 +19,7 @@ const CAT_COLOR: Record<string, string> = {
   "Bazy danych": "#818cf8",
   "DevOps & Narzędzia": "#22d3ee",
   "AI & Narzędzia": "#c084fc",
+  "CMS & E-commerce": "#3b82f6",
 };
 
 /** Grupuje techStack wg kategorii, zachowując kolejność pierwszego wystąpienia. */
