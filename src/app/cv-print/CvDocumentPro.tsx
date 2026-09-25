@@ -65,10 +65,11 @@ const CAT_EN: Record<string, string> = {
 };
 const LANG_EN: Record<string, string> = { Polski: "Polish", Angielski: "English" };
 
-/** Tematyczne grupowanie certów (klucze z data.ts) — czytelna mapa kompetencji zamiast ściany 14 pozycji. */
+/** Tematyczne grupowanie certów (klucze z data.ts) — czytelna mapa kompetencji zamiast ściany 16 pozycji. */
 const CERT_GROUPS: { pl: string; en: string; keys: string[] }[] = [
   { pl: "Backend & języki", en: "Backend & languages", keys: ["cert_python", "cert_js", "cert_php"] },
-  { pl: "Full-stack", en: "Full-stack", keys: ["cert_laravel"] },
+  { pl: "Full-stack", en: "Full-stack", keys: ["cert_laravel", "cert_laravel_php"] },
+  { pl: "CMS & E-commerce", en: "CMS & E-commerce", keys: ["cert_wordpress"] },
   { pl: "Bazy danych", en: "Databases", keys: ["cert_postgres", "cert_mysql"] },
   { pl: "DevOps & Cloud", en: "DevOps & Cloud", keys: ["cert_gitlab", "cert_aws", "cert_postman", "cert_docker"] },
   { pl: "AI & angielski", en: "AI & English", keys: ["cert_ai_coding", "cert_english", "cert_ai", "cert_claude"] },

@@ -13,7 +13,7 @@ const data: SiteData = {
     heroTagline:
       "Laravel, Vue 3 i Inertia.js spięte Dockerem oraz CI/CD — od backendu po reaktywny frontend.",
     seoDescription:
-      "Full Stack Developer — Laravel, Vue 3, PostgreSQL, Docker. Buduję produkcyjne aplikacje webowe. 14 certyfikatów, 250+ h szkoleń.",
+      "Full Stack Developer — Laravel, Vue 3, PostgreSQL, Docker. Buduję produkcyjne aplikacje webowe. 16 certyfikatów, 300+ h szkoleń.",
     bio: "Full Stack Developer w ekosystemie Laravela — Laravel, Vue 3, Inertia.js, PostgreSQL i Docker. Buduję kompletne aplikacje webowe, od backendu po reaktywny frontend i konteneryzację. Biegle wykorzystuję AI w wytwarzaniu oprogramowania — jako prompt engineer projektuję i optymalizuję prompty oraz orkiestruję wyspecjalizowane agenty AI, powierzając im konkretne zadania, co przyspiesza pracę i podnosi jakość kodu. Interesuję się również automatyzacją i CI/CD — buduję pipeline'y w GitLab CI/CD i GitHub Actions, dbając o powtarzalne wdrożenia i jakość kodu. W portfolio m.in. wdrożony produkcyjnie system do zarządzania pracą zespołu oraz aplikacja SaaS z płatnościami online (Stripe), dwuskładnikowym logowaniem (2FA) i analityką w czasie rzeczywistym. Szukam zespołu, w którym rozwinę się przy komercyjnych projektach.",
     cvSummary:
       "Full Stack Developer w ekosystemie Laravela (Laravel, Vue 3, Inertia.js, PostgreSQL, Docker) z naciskiem na jakość kodu i CI/CD. Buduję kompletne aplikacje webowe - od backendu po reaktywny frontend i konteneryzację. Biegle wykorzystuję AI w wytwarzaniu oprogramowania - jako prompt engineer projektuję i optymalizuję prompty oraz orkiestruję wyspecjalizowane agenty AI, powierzając im konkretne zadania, co przyspiesza pracę i podnosi jakość kodu.",
@@ -51,6 +51,10 @@ const data: SiteData = {
     {
       category: "Backend",
       items: ["PHP", "Laravel", "Livewire", "Node.js", "Python"],
+    },
+    {
+      category: "CMS & E-commerce",
+      items: ["WordPress", "WooCommerce"],
     },
     {
       category: "Frontend",
@@ -94,6 +98,19 @@ const data: SiteData = {
   // ─── Tech stack (bogaty) — karuzela ikon w Hero (V3) ───────────
   // Autorskie ikony: public/MyImage/tech/ic-<slug>.png. Kolejność = grupowanie kategorii.
   techStack: [
+    {
+      name: "WordPress",
+      category: "CMS & E-commerce",
+      icon: "/MyImage/tech/ic-wordpress.png",
+      description:
+        "Tworzenie stron i sklepów e-commerce, integracje płatności oraz rozszerzenia w oparciu o WooCommerce.",
+      points: [
+        "WooCommerce",
+        "Motywy i wtyczki",
+        "Optymalizacja (SEO/Speed)",
+        "PHP/MySQL",
+      ],
+    },
     {
       name: "Laravel",
       category: "Backend",
@@ -596,6 +613,24 @@ const data: SiteData = {
       title_en: "GitLab CI/CD from Scratch",
       platform: "Udemy",
       hours: 14,
+      date: "2026",
+    },
+    {
+      key: "cert_wordpress",
+      file: "/MyImage/CertyfikatWordPress&WooCommerce.jpg",
+      thumb: "/MyImage/cert-sm/CertyfikatWordPress&WooCommerce.jpg",
+      title: "WordPress 2026 Od Podstaw Do Eksperta + WooCommerce",
+      platform: "Udemy",
+      hours: 6.5,
+      date: "2026",
+    },
+    {
+      key: "cert_laravel_php",
+      file: "/MyImage/CertyfikatLaravel.jpg",
+      thumb: "/MyImage/cert-sm/CertyfikatLaravel.jpg",
+      title: "Laravel Framework - wielkie kompendium programisty PHP",
+      platform: "Udemy",
+      hours: 42,
       date: "2026",
     },
   ],
