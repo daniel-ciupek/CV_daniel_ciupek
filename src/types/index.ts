@@ -4,6 +4,8 @@ export interface Personal {
   avatar: string;
   /** Domyślne (profesjonalne) zdjęcie do morphu awatara w Hero */
   avatarPro: string;
+  /** Zdjęcie do PDF CV (/cv-print) */
+  avatarCv: string;
   /** Zdjęcie „hacker" pokazywane na hover (crossfade) w Hero */
   avatarHacker: string;
   bio: string;
@@ -50,6 +52,7 @@ export interface Experience {
   highlights?: string[];
   /** Wersje angielskie (dla /cv-print/en) */
   role_en?: string;
+  period_en?: string;
   description_en?: string;
   highlights_en?: string[];
 }

@@ -126,7 +126,7 @@ export default function CvDocumentPro({ lang }: { lang: Lang }) {
         <div className="cv2-photo-wrap">
           <Image
             className="cv2-photo-img"
-            src={p.avatarPro}
+            src={p.avatarCv}
             alt={p.name}
             width={118}
             height={118}
@@ -242,8 +242,11 @@ export default function CvDocumentPro({ lang }: { lang: Lang }) {
             {data.experience.map((e, i) => (
               <div key={i} className="cv2-exp">
                 <div className="cv2-exp-row">
-                  <span className="cv2-exp-role">{dash(en ? e.role_en ?? e.role : e.role)}</span>
-                  {e.period && <span className="cv2-exp-period">{e.period}</span>}
+                  <span className="cv2-exp-role">
+                    {dash(en ? e.role_en ?? e.role : e.role)}
+                    {e.org ? `, ${e.org}` : ""}
+                  </span>
+                  {e.period && <span className="cv2-exp-period">{en ? e.period_en ?? e.period : e.period}</span>}
                 </div>
                 <p className="cv2-exp-desc">{dash(en ? e.description_en ?? e.description : e.description)}</p>
                 {(en ? e.highlights_en ?? e.highlights : e.highlights)?.length ? (
