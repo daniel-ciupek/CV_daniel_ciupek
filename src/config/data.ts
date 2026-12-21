@@ -6,9 +6,9 @@ const data: SiteData = {
     name: "Daniel Ciupek",
     title: "Full Stack Developer",
     avatar: "/MyImage/avatarDc.jpeg",
-    avatarPro: "/MyImage/avatar-pro.jpg",
+    avatarPro: "/MyImage/avatar-pro-v2.jpg",
     avatarCv: "/MyImage/avatar-cv.webp",
-    avatarHacker: "/MyImage/avatar-hacker.jpg",
+    avatarHacker: "/MyImage/avatar-hacker-v2.jpg",
     tagline:
       "łączący Laravela, Inertię, Vue 3 i Reacta z DevOps — Docker, GitLab CI/CD i automatyzację.",
     heroTagline:
