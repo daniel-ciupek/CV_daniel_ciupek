@@ -7,6 +7,7 @@ const data: SiteData = {
     title: "Full Stack Developer",
     avatar: "/MyImage/avatarDc.jpeg",
     avatarPro: "/MyImage/avatar-pro.jpg",
+    avatarCv: "/MyImage/avatar-cv.webp",
     avatarHacker: "/MyImage/avatar-hacker.jpg",
     tagline:
       "łączący Laravela, Inertię, Vue 3 i Reacta z DevOps — Docker, GitLab CI/CD i automatyzację.",
@@ -366,22 +367,22 @@ const data: SiteData = {
   // ─── Doświadczenie ─────────────────────────────────────────────
   experience: [
     {
-      role: "Staż — Full Stack Developer",
-      period: "2026",
-      description:
-        "Praca w zespole developerskim przy rzeczywistych zadaniach projektowych — z naciskiem na współpracę, komunikację i wspólne standardy kodu.",
+      role: "Full Stack Developer (zlecenia)",
+      org: "Klinika Sprzętu",
+      period: "12.2023 - obecnie",
+      description: "Firma IT: serwis komputerów i usługi programistyczne.",
       highlights: [
-        "Współpraca w zespole w oparciu o Git flow i code review",
-        "Komunikacja i podział zadań w zespole, praca zgodnie z przyjętymi standardami",
-        "Udział w rozwoju aplikacji webowych — backend i frontend",
+        "Tworzenie stron i aplikacji webowych",
+        "Rozwój istniejących aplikacji: poprawki, nowe funkcje i utrzymanie",
+        "Automatyzacje i skrypty usprawniające powtarzalne zadania",
       ],
-      role_en: "Internship — Full Stack Developer",
-      description_en:
-        "Working in a development team on real project tasks — with a focus on collaboration, communication and shared code standards.",
+      role_en: "Full Stack Developer (freelance)",
+      period_en: "12.2023 - present",
+      description_en: "IT company: computer repair and software development services.",
       highlights_en: [
-        "Team collaboration based on Git flow and code review",
-        "Communication and task distribution within the team, working to agreed standards",
-        "Contributing to web application development — backend and frontend",
+        "Building websites and web applications",
+        "Developing existing applications: fixes, new features and maintenance",
+        "Automations and scripts streamlining repetitive tasks",
       ],
     },
   ],
